@@ -17,11 +17,20 @@ languages:
     params:
       description: A constellation of analytics, projects, and process design.
     menus:
-      # main:
-      #   - identifier: about
-      #     name: About
-      #     pageRef: /about
-      #     weight: 20
+       main:
+         - identifier: about
+           name: About
+           pageRef: /about
+           weight: 20
+         - identifier: skills
+           name: Skills
+           pageRef: /skills
+           weight: 20
+         - identifier: portfolio
+           name: Portfolio
+           pageRef: /portfolio
+           weight: 30
+
   
   zh:
     label: 简体中文

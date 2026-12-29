@@ -20,8 +20,8 @@ cards:
     - title: Notice
       desc: I am currently overhauling my site and portfolio. Please check back later!
       icon: fa-solid fa-pen-nib
-#       url: blog/
-#     - title: Docs
+#       url: about/
+#     - title: About
 #       desc: Organize reference material as Introduction, Get Started, Tutorial, and Reference.
 #       icon: fa-solid fa-book-open
 #       url: docs/
