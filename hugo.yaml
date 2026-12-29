@@ -6,7 +6,7 @@ disableLanguages: [zh, fr]
 enableGitInfo: true
 enableRobotsTXT: true
 enableEmoji: true
-timeZone: EST
+# timeZone: EST
 
 languages:
   en:
